@@ -1,0 +1,5 @@
+{
+  "name": "SplitSmart - Expense Tracker",
+  "description": "A web app to track shared expenses and split bills among friends. Features include group expense management and an AI-powered receipt scanner to automatically parse and add items from a bill.",
+  "requestFramePermissions": []
+}
